@@ -60,12 +60,6 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 | **[CareerBridge](https://github.com/MokshManral/CareerBridge)** | AI-powered internship application tracker with resume match scoring and ATS analysis. | React, FastAPI, PostgreSQL |
 | **[SheetSync](https://github.com/MokshManral/SheetSync)** | MERN app that syncs Shopify inventory from Google Sheets, with OAuth, encrypted tokens, a preview diff engine, per-row sync logs and retries. | MongoDB, Express, React, Node.js |
 
----|---|---|
-| **ShopFlow Analytics** | E-commerce data engineering project with ETL pipelines and Bronze, Silver, and Gold data layers. | Python, Pandas, SQL, AWS |
-| **TailorCV** | AI-powered ATS resume tailoring application that analyzes job descriptions and improves resume alignment. | React, FastAPI, Python, Gemini API |
-| **SupportSphere** | Role-based customer support and ticket management system for assigning employees and tracking issue resolution. | React, FastAPI, PostgreSQL, SQLAlchemy, JWT |
-| **EcoCycle** | Smart waste management and recycling application. | React, FastAPI, Firebase, AWS |
-
 ---
 
 ### 🌐 Connect With Me
@@ -90,7 +84,7 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 ### 🎯 Current Focus
 
-- Building real-world Data Engineering projects (next: moving ShopFlow to AWS S3 + Glue/Athena).
+- Building real-world Data Engineering projects (next: taking ShopFlow to AWS).
 - Learning AWS cloud services and architecture.
 - Improving Python, SQL, and ETL development.
 - Understanding data warehousing and pipeline optimization.
