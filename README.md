@@ -1,6 +1,6 @@
 # Hey, I'm Moksh Manral 👋
 
-### Aspiring Data Engineer | Python | SQL | AWS | ETL
+### Aspiring Data Engineer | Python | SQL | ETL
 
 I'm a 4th-year Computer Science Engineering student passionate about building data pipelines, backend systems, and scalable applications.
 
@@ -30,16 +30,14 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 **Data Engineering & Analytics**
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Backend & Development**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 **Tools & Platforms**
 
@@ -53,12 +51,10 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 | Project | Description | Technologies |
 |---|---|---|
-| **[ShopFlow Analytics](https://github.com/MokshManral/ShopFlow)** | End-to-end ETL pipeline over the Olist e-commerce dataset (~100K orders, 9 sources) using a Bronze → Silver → Gold architecture with data validation. AWS integration in progress. | Python, Pandas, SQL |
-| **[TailorCV](https://github.com/MokshManral/TailorCV)** | AI-powered ATS resume tailoring app that aligns a resume to each job description without making anything up. | React, FastAPI, Python, Gemini API |
-| **[SupportSphere](https://github.com/MokshManral/SupportSphere)** | Role-based customer support and ticketing system for assigning employees and tracking issue resolution. | React, FastAPI, PostgreSQL, SQLAlchemy, JWT |
+| **[ShopFlow Analytics](https://github.com/MokshManral/ShopFlow)** | End-to-end ETL pipeline over the Olist Brazilian e-commerce dataset (~100K orders) using a Bronze → Silver → Gold architecture, with validation stages for the Silver and Gold layers. | Python, Pandas |
+| **[TailorCV](https://github.com/MokshManral/TailorCV)** · [Live](https://tailor-cv-jet.vercel.app/) | AI resume tailoring app: scores a resume against a job description, finds matched and missing keywords, and produces a tailored resume without inventing experience. Supports PDF/DOCX upload and LaTeX/PDF export. | React, FastAPI, PostgreSQL, Gemini API |
+| **[SupportSphere](https://github.com/MokshManral/SupportSphere)** · [Live](https://support-sphere-wine.vercel.app/) | Role-based help desk where customers raise tickets, employees resolve them, and admins assign work and manage users. | React, Supabase (PostgreSQL, Row-Level Security) |
 | **[EcoCycle](https://github.com/MokshManral/EcoCycle)** | Waste segregation and pickup app: classifies a photo of an item with an on-device CLIP model, schedules pickups with OTP handover, and rewards users with EcoPoints. Runs fully offline. | React, FastAPI, PyTorch (CLIP), SQLite |
-| **[CareerBridge](https://github.com/MokshManral/CareerBridge)** | AI-powered internship application tracker with resume match scoring and ATS analysis. | React, FastAPI, PostgreSQL |
-| **[SheetSync](https://github.com/MokshManral/SheetSync)** | MERN app that syncs Shopify inventory from Google Sheets, with OAuth, encrypted tokens, a preview diff engine, per-row sync logs and retries. | MongoDB, Express, React, Node.js |
 
 ---
 
@@ -74,17 +70,9 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MokshManral&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MokshManral&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### 🎯 Current Focus
 
-- Building real-world Data Engineering projects (next: taking ShopFlow to AWS).
+- Building real-world Data Engineering projects (next: moving ShopFlow to an AWS S3 data lake).
 - Learning AWS cloud services and architecture.
 - Improving Python, SQL, and ETL development.
 - Understanding data warehousing and pipeline optimization.
