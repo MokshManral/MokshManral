@@ -53,6 +53,14 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 | Project | Description | Technologies |
 |---|---|---|
+| **[ShopFlow Analytics](https://github.com/MokshManral/ShopFlow)** | End-to-end ETL pipeline over the Olist e-commerce dataset (~100K orders, 9 sources) using a Bronze → Silver → Gold architecture with data validation. AWS integration in progress. | Python, Pandas, SQL |
+| **[TailorCV](https://github.com/MokshManral/TailorCV)** | AI-powered ATS resume tailoring app that aligns a resume to each job description without making anything up. | React, FastAPI, Python, Gemini API |
+| **[SupportSphere](https://github.com/MokshManral/SupportSphere)** | Role-based customer support and ticketing system for assigning employees and tracking issue resolution. | React, FastAPI, PostgreSQL, SQLAlchemy, JWT |
+| **[EcoCycle](https://github.com/MokshManral/EcoCycle)** | Waste segregation and pickup app: classifies a photo of an item with an on-device CLIP model, schedules pickups with OTP handover, and rewards users with EcoPoints. Runs fully offline. | React, FastAPI, PyTorch (CLIP), SQLite |
+| **[CareerBridge](https://github.com/MokshManral/CareerBridge)** | AI-powered internship application tracker with resume match scoring and ATS analysis. | React, FastAPI, PostgreSQL |
+| **[SheetSync](https://github.com/MokshManral/SheetSync)** | MERN app that syncs Shopify inventory from Google Sheets, with OAuth, encrypted tokens, a preview diff engine, per-row sync logs and retries. | MongoDB, Express, React, Node.js |
+
+---|---|---|
 | **ShopFlow Analytics** | E-commerce data engineering project with ETL pipelines and Bronze, Silver, and Gold data layers. | Python, Pandas, SQL, AWS |
 | **TailorCV** | AI-powered ATS resume tailoring application that analyzes job descriptions and improves resume alignment. | React, FastAPI, Python, Gemini API |
 | **SupportSphere** | Role-based customer support and ticket management system for assigning employees and tracking issue resolution. | React, FastAPI, PostgreSQL, SQLAlchemy, JWT |
@@ -82,7 +90,7 @@ Currently focused on **Data Engineering, AWS Cloud, Python, SQL, and modern data
 
 ### 🎯 Current Focus
 
-- Building real-world Data Engineering projects.
+- Building real-world Data Engineering projects (next: moving ShopFlow to AWS S3 + Glue/Athena).
 - Learning AWS cloud services and architecture.
 - Improving Python, SQL, and ETL development.
 - Understanding data warehousing and pipeline optimization.
